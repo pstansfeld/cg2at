@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="212 146 1740 428" role="img" aria-label="CG2AT wordmark">
+<title>CG2AT wordmark</title>
+<g fill="#3765BA">
+  <circle cx="405" cy="258" r="62" />
+<circle cx="514" cy="255" r="62" />
+<circle cx="318" cy="322" r="65" />
+<circle cx="318" cy="415" r="65" />
+<circle cx="402" cy="469" r="62" />
+<circle cx="509" cy="470" r="62" />
+  <circle cx="742" cy="251" r="57" /><circle cx="847" cy="249" r="54" /><circle cx="658" cy="321" r="60" /><circle cx="658" cy="410" r="60" /><circle cx="741" cy="469" r="58" /><circle cx="827" cy="470" r="56" /><circle cx="875" cy="421" r="43" /><circle cx="875" cy="365" r="35" /><circle cx="822" cy="365" r="25" /></g>
+<path fill="#1F499E" transform="translate(978 196)" d="M 5,113 C 14,44 67,0 143,0 C 215,0 263,37 263,95 C 263,142 236,172 192,208 L 118,261 H 222 V 245 L 280,293 L 222,341 V 325 H 0 V 265 L 152,145 C 180,123 194,108 194,90 C 194,69 175,57 143,57 C 108,57 82,76 71,113 Z" />
+<g fill="#087F75">
+  <path d="M 1337,492 L 1452,236 L 1588,492 M 1384,371 H 1527            M 1622,246 H 1888 M 1755,246 V 492" fill="none" stroke="#087F75" stroke-width="16" stroke-linecap="round" />
+  <circle cx="1452" cy="236" r="33" />
+<circle cx="1384" cy="371" r="31" />
+<circle cx="1527" cy="371" r="31" />
+<circle cx="1337" cy="492" r="32" />
+<circle cx="1588" cy="492" r="32" />
+  <circle cx="1622" cy="246" r="32" />
+<circle cx="1755" cy="246" r="32" />
+<circle cx="1888" cy="246" r="32" />
+<circle cx="1755" cy="371" r="31" />
+<circle cx="1755" cy="492" r="32" />
+</g>
+</svg>

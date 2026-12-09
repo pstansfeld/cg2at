@@ -3,6 +3,11 @@
 <p align="center">
                                    <b>**CG2AT v2 README**</b>
 </p>
+
+<p align="center">
+  <img src="assets/logo.svg" alt="CG2AT logo" width="320">
+</p>
+
 If you are using CG2AT2 please acknowledge by using the following citation:
 
 Vickery ON, Stansfeld PJ. 
